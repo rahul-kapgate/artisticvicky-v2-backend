@@ -3,6 +3,7 @@ import {
   parseUpdateCourseDetailsInput,
   parseUpdateCourseInput,
   parseAdminCourseListQuery,
+  parseCourseId,
 } from "./course-admin.validation.js";
 
 import {

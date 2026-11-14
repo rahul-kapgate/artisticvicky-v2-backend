@@ -8,6 +8,7 @@ export const findPublicCourses = async () => {
       c.slug,
       c.short_description,
       c.thumbnail_path,
+      c.thumbnail_url,
 
       c.is_free,
       c.price_amount,
@@ -44,6 +45,7 @@ export const findPublicCourseBySlug = async (slug) => {
       c.slug,
       c.short_description,
       c.thumbnail_path,
+      c.thumbnail_url,
 
       c.is_free,
       c.price_amount,
@@ -58,6 +60,7 @@ export const findPublicCourseBySlug = async (slug) => {
       cd.subtitle,
       cd.description,
       cd.banner_path,
+      cd.banner_url,
 
       cd.category,
       cd.level,

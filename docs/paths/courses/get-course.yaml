@@ -74,8 +74,8 @@ get:
               description: "Complete preparation program covering all major sections of the examination."
 
               media:
-                thumbnailPath: "/courses/thumbnails/aac-cet.jpg"
-                bannerPath: "/courses/banners/aac-cet-banner.jpg"
+                thumbnailUrl: "/courses/thumbnails/aac-cet.jpg"
+                bannerUrl: "/courses/banners/aac-cet-banner.jpg"
 
               category: "Entrance Exam"
 

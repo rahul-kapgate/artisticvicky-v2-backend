@@ -17,7 +17,7 @@ export const getCourses = async () => {
 
     shortDescription: course.short_description,
 
-    thumbnailPath: course.thumbnail_path,
+    tuhumbnailUrl: course.thumbnail_url,
 
     estimatedDurationMinutes: course.estimated_duration_minutes,
 
@@ -61,8 +61,8 @@ export const getCourseBySlug = async (slug) => {
     description: course.description,
 
     media: {
-      thumbnailPath: course.thumbnail_path,
-      bannerPath: course.banner_path,
+      thumbnailUrl: course.thumbnail_url,
+      bannerUrl: course.banner_url,
     },
 
     category: course.category,

@@ -133,6 +133,7 @@ export const createAdminCourse = async ({ input, adminUserId }) => {
       {
         bannerPath: input.bannerPath,
         bannerFileId: input.bannerFileId,
+        bannerUrl: input.bannerUrl,
       },
       client,
     );

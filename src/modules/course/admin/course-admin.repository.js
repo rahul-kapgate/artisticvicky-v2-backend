@@ -35,6 +35,7 @@ export const createCourse = async (
     shortDescription,
     thumbnailPath,
     thumbnailFileId,
+    thumbnailUrl,
 
     visibility,
 
@@ -74,7 +75,8 @@ export const createCourse = async (
           access_duration_days,
           access_end_at,
 
-          created_by
+          created_by,
+          thumbnail_url
         )
 
         VALUES
@@ -98,7 +100,8 @@ export const createCourse = async (
           $12,
 
           $13,
-          $14
+          $14,
+          $15
         )
 
         RETURNING
@@ -109,6 +112,7 @@ export const createCourse = async (
           short_description,
           thumbnail_path,
           thumbnail_file_id,
+          thumbnail_url,
 
           status,
           visibility,
@@ -151,6 +155,7 @@ export const createCourse = async (
       accessEndAt ? new Date(accessEndAt) : null,
 
       createdBy,
+      thumbnailUrl ?? null,
     ],
   );
 
@@ -159,7 +164,7 @@ export const createCourse = async (
 
 export const createCourseDetails = async (
   courseId,
-  { bannerPath, bannerFileId },
+  { bannerPath, bannerFileId, bannerUrl },
   client,
 ) => {
   const result = await client.query(
@@ -168,10 +173,11 @@ export const createCourseDetails = async (
         (
           course_id,
           banner_path,
-          banner_file_id
+          banner_file_id,
+          banner_url
         )
 
-        VALUES ($1, $2, $3)
+        VALUES ($1, $2, $3, $4)
 
         RETURNING
           id,
@@ -180,6 +186,7 @@ export const createCourseDetails = async (
           description,
           banner_path,
         banner_file_id,
+          banner_url,
           category,
           level,
           language,
@@ -193,7 +200,7 @@ export const createCourseDetails = async (
           created_at,
           updated_at
       `,
-    [courseId, bannerPath ?? null, bannerFileId ?? null],
+    [courseId, bannerPath ?? null, bannerFileId ?? null, bannerUrl ?? null],
   );
 
   return result.rows[0];
@@ -235,6 +242,8 @@ export const updateCourseDetails = async (courseId, input, client) => {
     bannerPath: "banner_path",
 
     bannerFileId: "banner_file_id",
+
+    bannerUrl: "banner_url",
 
     category: "category",
 
@@ -300,6 +309,7 @@ export const updateCourseDetails = async (courseId, input, client) => {
             description,
             banner_path,
             banner_file_id,
+            banner_url,
 
             category,
             level,
@@ -336,6 +346,7 @@ export const getCourseForUpdate = async (courseId, client) => {
             short_description,
             thumbnail_path,
             thumbnail_file_id,
+            thumbnail_url,
 
             status,
             visibility,
@@ -378,6 +389,8 @@ export const updateCourse = async (courseId, input, client) => {
     thumbnailPath: "thumbnail_path",
 
     thumbnailFileId: "thumbnail_file_id",
+
+    thumbnailUrl: "thumbnail_url",
 
     visibility: "visibility",
 
@@ -439,6 +452,7 @@ export const updateCourse = async (courseId, input, client) => {
             short_description,
             thumbnail_path,
             thumbnail_file_id,
+            thumbnail_url,
 
             status,
             visibility,
@@ -478,7 +492,8 @@ export const getCourseForPublish = async (courseId, client) => {
             slug,
             short_description,
             thumbnail_path,
-            thumbnail_file_id
+            thumbnail_file_id,
+            thumbnail_url,
 
             status,
             visibility,
@@ -520,6 +535,7 @@ export const getCourseForPublish = async (courseId, client) => {
             description,
             banner_path,
             banner_file_id,
+            banner_url,
 
             category,
             level,
@@ -573,6 +589,10 @@ export const publishCourse = async (courseId, client) => {
             title,
             slug,
             short_description,
+            tshort_description,
+
+            thumbnail_path,
+            thumbnail_file_id,
             thumbnail_url,
 
             status,
@@ -700,6 +720,7 @@ export const listAdminCourses = async ({ page, limit, status, search }) => {
             c.short_description,
             c.thumbnail_path,
             c.thumbnail_file_id,
+            c.thumbnail_url,
 
             c.status,
             c.visibility,
@@ -722,6 +743,7 @@ export const listAdminCourses = async ({ page, limit, status, search }) => {
             c.updated_at,
 
             d.category,
+            d.banner_url,
 
             u.name AS created_by_name,
             u.email AS created_by_email
@@ -764,6 +786,7 @@ export const getAdminCourseById = async (courseId) => {
             c.short_description,
             c.thumbnail_path,
             c.thumbnail_file_id,
+            c.thumbnail_url,
 
             c.status,
             c.visibility,
@@ -792,6 +815,7 @@ export const getAdminCourseById = async (courseId) => {
             d.description,
             d.banner_path,
             d.banner_file_id,
+            d.banner_url,
 
             d.category,
             d.level,

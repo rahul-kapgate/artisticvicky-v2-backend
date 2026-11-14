@@ -57,7 +57,7 @@ get:
 
                 shortDescription: "Complete preparation for MAH AAC CET."
 
-                thumbnailPath: "/courses/thumbnails/aac-cet.jpg"
+                thumbnailUrl: "/courses/thumbnails/aac-cet.jpg"
 
                 estimatedDurationMinutes: 7200
 

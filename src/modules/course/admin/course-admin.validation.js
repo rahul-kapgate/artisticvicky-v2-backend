@@ -2,6 +2,19 @@ import { z } from "zod";
 
 import AppError from "../../../utils/AppError.js";
 
+const imageUrlSchema = z
+  .string()
+  .trim()
+  .max(2048)
+  .url("Invalid image URL")
+  .refine(
+    (value) => value.startsWith("https://"),
+    {
+      message: "Image URL must use HTTPS",
+    },
+  )
+  .nullable()
+  .optional();
 const createCourseSchema = z
   .object({
     title: z
@@ -21,6 +34,8 @@ const createCourseSchema = z
 
     thumbnailFileId: z.string().trim().min(1).optional().nullable(),
 
+    thumbnailUrl: imageUrlSchema,
+
     bannerPath: z
       .string()
       .trim()
@@ -29,6 +44,8 @@ const createCourseSchema = z
       .nullable(),
 
     bannerFileId: z.string().trim().min(1).optional().nullable(),
+
+    bannerUrl: imageUrlSchema,
 
     visibility: z.enum(["public", "unlisted"]).default("public"),
 
@@ -56,6 +73,8 @@ const createCourseSchema = z
       })
       .optional()
       .nullable(),
+
+      thumbnailUrl: imageUrlSchema,
   })
   .superRefine((data, ctx) => {
     /*
@@ -226,6 +245,8 @@ const updateCourseDetailsSchema = z
     liveClassesAvailable: z.boolean().optional(),
 
     whatsappContact: z.string().trim().max(20).nullable().optional(),
+
+    bannerUrl: imageUrlSchema,
   })
   .refine((data) => Object.keys(data).length > 0, {
     message: "At least one field must be provided",
@@ -272,6 +293,8 @@ const updateCourseSchema = z
       })
       .nullable()
       .optional(),
+
+      thumbnailUrl: imageUrlSchema,
   })
   .refine((data) => Object.keys(data).length > 0, {
     message: "At least one field must be provided",
