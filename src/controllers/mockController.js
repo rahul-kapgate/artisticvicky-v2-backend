@@ -1,6 +1,5 @@
 import { supabase } from "../config/supabaseClient.js";
-import { s3 } from "../config/s3Client.js";
-import { PutObjectCommand } from "@aws-sdk/client-s3";
+import { uploadImage } from "../services/storage.service.js";
 import dotenv from "dotenv";
 dotenv.config();
 
@@ -303,26 +302,9 @@ export const getMockAttemptDetails = async (req, res) => {
 const normalizeQuestionText = (t = "") =>
   t.trim().replace(/\s+/g, " ").toLowerCase();
 
-const safeName = (name = "image") =>
-  name.replace(/[^a-zA-Z0-9._-]/g, "_");
-
 async function uploadMockImage({ file, course_id }) {
-  const bucket = process.env.AWS_S3_BUCKET;
-  const fileKey = `mock-test-images/${course_id}/${Date.now()}_${safeName(file.originalname)}`;
-
-  const command = new PutObjectCommand({
-    Bucket: bucket,
-    Key: fileKey,
-    Body: file.buffer,
-    ContentType: file.mimetype,
-  });
-
-  await s3.send(command);
-
-  // standard S3 object URL
-  const publicUrl = `https://${bucket}.s3.${process.env.AWS_REGION}.amazonaws.com/${fileKey}`;
-
-  return publicUrl;
+  const { url } = await uploadImage(supabase, file, `mock-test-images/${course_id}`);
+  return url;
 }
 
 export const createMockQuestion = async (req, res) => {
