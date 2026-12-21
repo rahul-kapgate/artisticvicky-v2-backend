@@ -1,6 +1,5 @@
 import { supabase } from "../config/supabaseClient.js";
-import { s3 } from "../config/s3Client.js";
-import { PutObjectCommand } from "@aws-sdk/client-s3";
+import { uploadImage } from "../services/storage.service.js";
 
 // 1️⃣ Get all PYQ papers for a course
 export const getPYQPapers = async (req, res) => {
@@ -248,23 +247,9 @@ export const getPYQQuestionsWithImages = async (req, res) => {
 };
 
 
-const safeName = (name = "image") =>
-  name.replace(/[^a-zA-Z0-9._-]/g, "_");
-
 async function uploadPYQImage({ file, paper_id }) {
-  const bucket = process.env.AWS_S3_BUCKET;
-  const fileKey = `pyq-images/${paper_id}/${Date.now()}_${safeName(file.originalname)}`;
-
-  const command = new PutObjectCommand({
-    Bucket: bucket,
-    Key: fileKey,
-    Body: file.buffer,
-    ContentType: file.mimetype,
-  });
-
-  await s3.send(command);
-
-  return `https://${bucket}.s3.${process.env.AWS_REGION}.amazonaws.com/${fileKey}`;
+  const { url } = await uploadImage(supabase, file, `pyq-images/${paper_id}`);
+  return url;
 }
 
 export const updatePYQQuestionImage = async (req, res) => {

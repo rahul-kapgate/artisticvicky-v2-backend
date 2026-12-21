@@ -1,7 +1,6 @@
 import { supabase } from "../config/supabaseClient.js";
 import multer from "multer";
-import { s3 } from "../config/s3Client.js";
-import { PutObjectCommand, DeleteObjectCommand } from "@aws-sdk/client-s3";
+import { uploadImage, deleteImage } from "../services/storage.service.js";
 
 /**
  * Multer config
@@ -20,54 +19,12 @@ const upload = multer({
 
 export const uploadMasterclassImage = upload.single("image");
 
-const safeName = (name = "image") => name.replace(/[^a-zA-Z0-9._-]/g, "_");
-
-const buildS3Url = (key) =>
-  `https://${process.env.AWS_S3_BUCKET}.s3.${process.env.AWS_REGION}.amazonaws.com/${key}`;
-
 async function uploadCourseImage(file) {
-  const key = `masterclass-images/${Date.now()}_${safeName(file.originalname)}`;
-
-  const command = new PutObjectCommand({
-    Bucket: process.env.AWS_S3_BUCKET,
-    Key: key,
-    Body: file.buffer,
-    ContentType: file.mimetype,
-  });
-
-  await s3.send(command);
-
-  return {
-    key,
-    url: buildS3Url(key),
-  };
+  return uploadImage(supabase, file, "masterclass-images");
 }
 
-function getS3KeyFromUrl(url) {
-  if (!url) return null;
-
-  try {
-    const parsed = new URL(url);
-    const expectedHost = `${process.env.AWS_S3_BUCKET}.s3.${process.env.AWS_REGION}.amazonaws.com`;
-
-    if (parsed.host !== expectedHost) return null;
-
-    return decodeURIComponent(parsed.pathname.replace(/^\/+/, ""));
-  } catch {
-    return null;
-  }
-}
-
-async function deleteCourseImageFromS3(imageUrl) {
-  const key = getS3KeyFromUrl(imageUrl);
-  if (!key) return;
-
-  const command = new DeleteObjectCommand({
-    Bucket: process.env.AWS_S3_BUCKET,
-    Key: key,
-  });
-
-  await s3.send(command);
+async function deleteCourseImageFromStorage(imageUrl) {
+  return deleteImage(supabase, imageUrl, ["Courses-images", "masterclass-images"]);
 }
 
 const parseBoolean = (value, defaultValue = false) => {
@@ -150,7 +107,7 @@ export const createMasterclass = async (req, res) => {
       });
     }
 
-    // Upload image to S3
+    // Upload image to Supabase Storage
     const { url: imageUrl } = await uploadCourseImage(file);
     uploadedImageUrl = imageUrl;
 
@@ -210,7 +167,7 @@ export const createMasterclass = async (req, res) => {
       // rollback uploaded image
       if (uploadedImageUrl) {
         try {
-          await deleteCourseImageFromS3(uploadedImageUrl);
+          await deleteCourseImageFromStorage(uploadedImageUrl);
         } catch (err) {
           console.error("Image rollback delete failed:", err.message);
         }
@@ -232,7 +189,7 @@ export const createMasterclass = async (req, res) => {
 
     if (uploadedImageUrl) {
       try {
-        await deleteCourseImageFromS3(uploadedImageUrl);
+        await deleteCourseImageFromStorage(uploadedImageUrl);
       } catch (err) {
         console.error("Image cleanup failed:", err.message);
       }
@@ -306,15 +263,6 @@ export const updateMasterclass = async (req, res) => {
     if (req.file) {
       const uploaded = await uploadCourseImage(req.file);
       imageUrl = uploaded.url;
-
-      // delete old image after new upload success
-      if (existingCourse.image) {
-        try {
-          await deleteCourseImageFromS3(existingCourse.image);
-        } catch (deleteErr) {
-          console.error("Old image delete failed:", deleteErr.message);
-        }
-      }
     }
 
     const { data: updatedCourse, error: updateCourseError } = await supabase
@@ -350,6 +298,15 @@ export const updateMasterclass = async (req, res) => {
       .single();
 
     if (updateCourseError) throw updateCourseError;
+
+    // Delete the old object only after the DB stores the replacement URL.
+    if (req.file && existingCourse.image && existingCourse.image !== imageUrl) {
+      try {
+        await deleteCourseImageFromStorage(existingCourse.image);
+      } catch (deleteErr) {
+        console.error("Old image delete failed:", deleteErr.message);
+      }
+    }
 
     const { data: updatedDetails, error: updateDetailsError } = await supabase
       .from("masterclass_details")

@@ -1,7 +1,6 @@
 import { supabase } from "../config/supabaseClient.js";
 import multer from "multer";
-import { s3 } from "../config/s3Client.js";
-import { PutObjectCommand, DeleteObjectCommand } from "@aws-sdk/client-s3";
+import { uploadImage, deleteImage } from "../services/storage.service.js";
 
 export const uploadArt = multer({
   storage: multer.memoryStorage(),
@@ -14,54 +13,12 @@ export const uploadArt = multer({
   },
 });
 
-const safeName = (name = "image") => name.replace(/[^a-zA-Z0-9._-]/g, "_");
-
-const buildS3Url = (key) =>
-  `https://${process.env.AWS_S3_BUCKET}.s3.${process.env.AWS_REGION}.amazonaws.com/${key}`;
-
 async function uploadArtworkImage(file) {
-  const key = `students-artworks/${Date.now()}_${safeName(file.originalname)}`;
-
-  const command = new PutObjectCommand({
-    Bucket: process.env.AWS_S3_BUCKET,
-    Key: key,
-    Body: file.buffer,
-    ContentType: file.mimetype,
-  });
-
-  await s3.send(command);
-
-  return {
-    key,
-    url: buildS3Url(key),
-  };
+  return uploadImage(supabase, file, "students-artworks");
 }
 
-function getS3KeyFromUrl(url) {
-  if (!url) return null;
-
-  try {
-    const parsed = new URL(url);
-    const expectedHost = `${process.env.AWS_S3_BUCKET}.s3.${process.env.AWS_REGION}.amazonaws.com`;
-
-    if (parsed.host !== expectedHost) return null;
-
-    return decodeURIComponent(parsed.pathname.replace(/^\/+/, ""));
-  } catch {
-    return null;
-  }
-}
-
-async function deleteArtworkImageFromS3(imageUrl) {
-  const key = getS3KeyFromUrl(imageUrl);
-  if (!key) return;
-
-  const command = new DeleteObjectCommand({
-    Bucket: process.env.AWS_S3_BUCKET,
-    Key: key,
-  });
-
-  await s3.send(command);
+async function deleteArtworkImageFromStorage(imageUrl) {
+  return deleteImage(supabase, imageUrl, ["students-artworks"]);
 }
 
 // 📌 ADD ARTWORK (ADMIN ONLY)
@@ -84,7 +41,7 @@ export const createStudentArtWork = async (req, res) => {
       });
     }
 
-    // ✅ Upload to S3
+    // ✅ Upload to Supabase Storage
     const { url: imageUrl } = await uploadArtworkImage(file);
 
     // ✅ Insert into Supabase table
@@ -190,15 +147,6 @@ export const updateStudentArtWork = async (req, res) => {
     if (req.file) {
       const uploaded = await uploadArtworkImage(req.file);
       imageUrl = uploaded.url;
-
-      // optional old image delete
-      if (existing.image) {
-        try {
-          await deleteArtworkImageFromS3(existing.image);
-        } catch (deleteErr) {
-          console.error("Old artwork image delete failed:", deleteErr.message);
-        }
-      }
     }
 
     const { data, error } = await supabase
@@ -214,6 +162,15 @@ export const updateStudentArtWork = async (req, res) => {
       .select();
 
     if (error) throw error;
+
+    // Delete the old object only after the DB stores the replacement URL.
+    if (req.file && existing.image && existing.image !== imageUrl) {
+      try {
+        await deleteArtworkImageFromStorage(existing.image);
+      } catch (deleteErr) {
+        console.error("Old artwork image delete failed:", deleteErr.message);
+      }
+    }
 
     res.status(200).json({
       success: true,
@@ -247,21 +204,21 @@ export const deleteStudentArtWork = async (req, res) => {
         .json({ success: false, message: "Artwork not found" });
     }
 
-    // ✅ Remove image from S3
-    if (artwork.image) {
-      try {
-        await deleteArtworkImageFromS3(artwork.image);
-      } catch (deleteErr) {
-        console.error("Artwork image delete failed:", deleteErr.message);
-      }
-    }
-
     const { error } = await supabase
       .from("student_art_work")
       .delete()
       .eq("id", id);
 
     if (error) throw error;
+
+    // ✅ Remove image from Supabase Storage
+    if (artwork.image) {
+      try {
+        await deleteArtworkImageFromStorage(artwork.image);
+      } catch (deleteErr) {
+        console.error("Artwork image delete failed:", deleteErr.message);
+      }
+    }
 
     res.status(200).json({
       success: true,
