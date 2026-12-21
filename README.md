@@ -170,13 +170,14 @@ The platform supports learning resources such as:
 
 The backend contains tooling for cloud/file operations, including:
 
-- AWS S3 SDK
-- Backblaze B2 client
+- Supabase Storage for course, masterclass, student artwork, mock test and PYQ images
+- Backblaze B2 for learning resources (via the S3-compatible AWS SDK)
 - Multer upload handling
 
 Relevant dependencies:
 
 ```text
+@supabase/supabase-js
 @aws-sdk/client-s3
 backblaze-b2
 multer
@@ -320,8 +321,9 @@ These endpoints allow the frontend admin application to manage platform content 
 
 | Technology | Purpose |
 | --- | --- |
-| AWS SDK S3 | Object storage integration |
-| Backblaze B2 | Object storage integration |
+| Supabase Storage | Image uploads and deletion |
+| AWS SDK S3 | S3-compatible client for Backblaze B2 |
+| Backblaze B2 | Learning resource storage |
 | Multer | Multipart/file upload handling |
 
 ## Payments & Communication
@@ -379,7 +381,7 @@ These endpoints allow the frontend admin application to manage platform content 
 ┌────────────┐ ┌──────────┐ ┌─────────────┐
 │ Database   │ │ Storage  │ │ Integrations│
 │            │ │          │ │             │
-│ Supabase   │ │ AWS S3   │ │ Razorpay    │
+│ Supabase   │ │ Supabase │ │ Razorpay    │
 │ PostgreSQL │ │ B2       │ │ Resend      │
 │ / MongoDB  │ │          │ │ Google Auth │
 └────────────┘ └──────────┘ └─────────────┘
@@ -544,7 +546,7 @@ Backend Validation
   │
   ▼
 Cloud Storage
-(AWS S3 / B2)
+(Supabase Storage / Backblaze B2)
   │
   ▼
 Stored File Metadata
@@ -635,9 +637,10 @@ Typical categories include:
 NODE_ENV=development
 PORT=5000
 
-# Database
+# Database and image storage (server only)
 SUPABASE_URL=
-SUPABASE_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+SUPABASE_STORAGE_BUCKET=artisticvicky-assets
 
 # Authentication
 JWT_SECRET=
@@ -649,11 +652,13 @@ RESEND_API_KEY=
 RAZORPAY_KEY_ID=
 RAZORPAY_KEY_SECRET=
 
-# Storage
-AWS_REGION=
-AWS_ACCESS_KEY_ID=
-AWS_SECRET_ACCESS_KEY=
-AWS_BUCKET_NAME=
+# Backblaze B2 resource storage
+B2_REGION=
+B2_ENDPOINT=
+B2_KEY_ID=
+B2_APPLICATION_KEY=
+B2_BUCKET_NAME=
+B2_PUBLIC_BASE_URL=
 
 # Frontend / CORS
 FRONTEND_URL=http://localhost:5173
@@ -668,6 +673,26 @@ Depending on the active storage/database modules, additional variables may be re
 - Production domains
 
 > Use the variable names referenced by the current source code when configuring the environment. Never commit real secrets.
+
+### Legacy AWS S3 migration
+
+Image storage now uses Supabase Storage. The backend runtime no longer needs AWS
+S3 credentials, bucket name or region. Keep the AWS SDK dependency: Backblaze
+B2 uses its S3-compatible API and separate B2 credentials.
+
+The one-time `scripts/migrate-image-urls.js` audit/rollback still needs the
+original `AWS_S3_BUCKET` and `AWS_REGION` values in the local migration
+environment (no AWS access key or secret key is used). Keep the original
+migration report privately; it may include live-test snapshots. Exclude
+`migration-reports/` and `s3-backup/` from Git. Do not run migration or rollback
+as part of application startup.
+
+Before retiring the old bucket, deploy the Supabase-enabled backend, verify
+existing images and new uploads across clients, confirm there are no remaining
+legacy references, and test the B2 resource flows. Retain the old bucket and
+backup during the rollback window. Rolling back application code alone does not
+reverse database URL changes, and the report does not cover images created after
+the migration.
 
 ---
 
