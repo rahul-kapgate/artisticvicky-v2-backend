@@ -6,6 +6,7 @@ const imagePrefixes = new Set([
   "students-artworks",
   "mock-test-images",
   "pyq-images",
+  "affiliate-product-images",
 ]);
 
 function getBucket(client) {
