@@ -26,6 +26,10 @@ import liveTestRoutes from "./routes/liveTestRoutes.js";
 import courseReviewRoutes from "./routes/courseReviewRoutes.js";
 import reportRoutes from "./routes/report.routes.js";
 import faqRoutes from "./routes/faq.routes.js";
+import {
+  publicRouter as affiliateProductRoutes,
+  adminRouter as adminAffiliateProductRoutes,
+} from "./routes/affiliateProductRoutes.js";
 import accountDeletionRoutes from "./routes/accountDeletion.routes.js";
 import internalRoutes from "./routes/internal.routes.js";
 // import { errorHandler } from "./middlewares/errorHandler.js";
@@ -47,6 +51,8 @@ app.use(cookieParser());
 // 🔗 Routes
 app.use("/api/auth", authRoutes);
 app.use("/api/course", courseRoutes);
+app.use("/api/admin/affiliate-products", adminAffiliateProductRoutes);
+app.use("/api/affiliate-products", affiliateProductRoutes);
 app.use("/api/admin", adminRoutes);
 app.use("/api/mock-test", mockRoutes);
 app.use("/api/user", userRoutes);
