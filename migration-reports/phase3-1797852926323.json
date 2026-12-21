@@ -1,0 +1,3801 @@
+{
+  "version": 1,
+  "config": {
+    "projectUrl": "https://jofgujxmsxubscczjimz.supabase.co",
+    "bucket": "artisticvicky-assets",
+    "awsBucket": "artisticvickey-v3",
+    "awsRegion": "ap-south-2"
+  },
+  "createdAt": "2026-12-21T11:35:26.313Z",
+  "changes": [
+    {
+      "table": "courses",
+      "column": "image",
+      "id": 1,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/Courses-images/1794233551565_1000405395.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/Courses-images/1794233551565_1000405395.png"
+    },
+    {
+      "table": "courses",
+      "column": "image",
+      "id": 12,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/Courses-images/1794237637987_1000405461.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/Courses-images/1794237637987_1000405461.png"
+    },
+    {
+      "table": "courses",
+      "column": "image",
+      "id": 13,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/Courses-images/1794237831631_1000405464.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/Courses-images/1794237831631_1000405464.jpg"
+    },
+    {
+      "table": "courses",
+      "column": "image",
+      "id": 16,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/Courses-images/1794237444699_1000405460.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/Courses-images/1794237444699_1000405460.png"
+    },
+    {
+      "table": "courses",
+      "column": "image",
+      "id": 27,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/Courses-images/1780845256784_1000330596.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/Courses-images/1780845256784_1000330596.png"
+    },
+    {
+      "table": "courses",
+      "column": "image",
+      "id": 28,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/masterclass-images/1790096059425_1000378216.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/masterclass-images/1790096059425_1000378216.png"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 9,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780850298377_1000248074.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780850298377_1000248074.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 10,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780850146100_1000245602.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780850146100_1000245602.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 11,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780850047002_1000248806.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780850047002_1000248806.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 21,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780847910910_1000330620.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780847910910_1000330620.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 22,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780847863037_1000330632.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780847863037_1000330632.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 23,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780847105721_1000261470.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780847105721_1000261470.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 24,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780846621495_1000246887.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780846621495_1000246887.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 27,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780846552471_1000317821.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780846552471_1000317821.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 28,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1780851970737_1000330669.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1780851970737_1000330669.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 29,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1781489684328_1000333837.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1781489684328_1000333837.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 30,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1786167932803_1000353942.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1786167932803_1000353942.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 31,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1786356701159_1000353686.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1786356701159_1000353686.jpg"
+    },
+    {
+      "table": "student_art_work",
+      "column": "image",
+      "id": 32,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/students-artworks/1786680570478_1000355007.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/students-artworks/1786680570478_1000355007.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 20,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781012585654_1000252407.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781012585654_1000252407.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 21,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147992439_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147992439_1000170041.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 108,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147559010_1000170077.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147559010_1000170077.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 109,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147536587_1000170079.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147536587_1000170079.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 110,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147494776_1000260550.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147494776_1000260550.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 111,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147465307_1000170083.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147465307_1000170083.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 112,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781012642103_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781012642103_1000170085.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 113,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781150244297_1000332407.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781150244297_1000332407.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 114,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147586449_1000210566.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147586449_1000210566.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 115,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148925738_1000170096.webp",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148925738_1000170096.webp"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 150,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147607497_1000170110.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147607497_1000170110.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 151,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781153232867_1000332444.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781153232867_1000332444.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 178,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781149176026_1000279208.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781149176026_1000279208.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 194,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147727829_1000170100.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147727829_1000170100.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 197,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148809369_1000332397.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148809369_1000332397.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 204,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781149986221_1000170104.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781149986221_1000170104.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 209,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148607317_1000332392.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148607317_1000332392.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 211,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147939157_1000307868.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147939157_1000307868.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 232,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781149229330_1000170119.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781149229330_1000170119.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 609,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147800113_1000241303.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147800113_1000241303.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 610,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781152600806_1000332436.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781152600806_1000332436.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 611,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781152507963_1000332435.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781152507963_1000332435.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 612,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781152137073_1000332433.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781152137073_1000332433.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 613,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781153016793_1000332440.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781153016793_1000332440.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 614,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151876697_1000332432.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151876697_1000332432.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 615,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151665767_1000332431.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151665767_1000332431.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 616,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151550799_1000332430.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151550799_1000332430.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 617,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151432823_1000332429.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151432823_1000332429.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 618,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151339150_1000332428.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151339150_1000332428.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 626,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148476741_1000279124.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148476741_1000279124.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 627,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148081911_1000279125.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148081911_1000279125.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 628,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148432905_1000279127.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148432905_1000279127.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 629,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148241906_1000279128.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148241906_1000279128.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 630,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148048315_1000279129.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148048315_1000279129.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 631,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147883618_1000279131.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147883618_1000279131.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 634,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781149897868_1000279207.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781149897868_1000279207.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 635,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781150280703_1000279208.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781150280703_1000279208.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 636,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781150689033_1000279209.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781150689033_1000279209.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 638,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148858793_1000307866.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148858793_1000307866.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 639,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781150731673_1000307866.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781150731673_1000307866.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 640,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151063058_1000307866.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151063058_1000307866.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 651,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151031913_1000302490.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151031913_1000302490.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 652,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781153625087_1000332446.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781153625087_1000332446.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 653,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781150028823_1000302490.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781150028823_1000302490.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 654,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781149196938_1000302490.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781149196938_1000302490.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 707,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151005107_1000332424.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151005107_1000332424.png"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 711,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148381307_1000307866.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148381307_1000307866.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 717,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781149104219_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781149104219_1000170085.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 720,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148187421_1000307868.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148187421_1000307868.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 721,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781148021272_1000307870.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781148021272_1000307870.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 728,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781153380994_1000307872.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781153380994_1000307872.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 732,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1786262376784_1000354485.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1786262376784_1000354485.jpg"
+    },
+    {
+      "table": "mock_questions",
+      "column": "image_url",
+      "id": 734,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1795098529503_IMG_0398.jpeg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1795098529503_IMG_0398.jpeg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 3,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156076089_1000252407.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156076089_1000252407.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 5,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156099119_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156099119_1000170041.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 6,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156145862_1000170077.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156145862_1000170077.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 8,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156180460_1000170079.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156180460_1000170079.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 10,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156201238_1000260550.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156201238_1000260550.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 13,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156225036_1000170083.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156225036_1000170083.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 23,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156261022_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156261022_1000170085.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 40,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/2/1781156288036_1000332407.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/2/1781156288036_1000332407.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 43,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781156386781_1000170090.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781156386781_1000170090.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 47,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781156454220_1000170096.webp",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781156454220_1000170096.webp"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 52,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781156470164_1000332444.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781156470164_1000332444.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 58,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781166402746_1000170100.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781166402746_1000170100.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 64,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781166438493_1000332397.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781166438493_1000332397.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 67,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781166489591_1000170104.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781166489591_1000170104.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 71,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781166534610_1000332392.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781166534610_1000332392.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 72,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781166562502_1000170110.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781166562502_1000170110.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 74,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781167464440_1000307868.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781167464440_1000307868.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 78,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781167583351_1000332489.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781167583351_1000332489.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 80,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/1/1781167501952_1000170119.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/1/1781167501952_1000170119.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 84,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/3/1781167638817_1000332490.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/3/1781167638817_1000332490.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 85,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/3/1781167702395_1000252494.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/3/1781167702395_1000252494.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 92,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/3/1781167756562_1000170083.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/3/1781167756562_1000170083.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 101,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/3/1781167861185_1000332494.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/3/1781167861185_1000332494.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 102,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/3/1781167875144_1000332495.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/3/1781167875144_1000332495.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 105,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/3/1781167887781_1000332496.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/3/1781167887781_1000332496.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 120,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/3/1781167981122_1000332499.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/3/1781167981122_1000332499.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 121,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168029219_1000279208.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168029219_1000279208.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 124,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168089525_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168089525_1000170041.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 127,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168334996_1000332502.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168334996_1000332502.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 129,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168344012_1000332503.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168344012_1000332503.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 132,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168853143_1000332506.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168853143_1000332506.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 141,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168866365_1000332507.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168866365_1000332507.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 142,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168881272_1000332508.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168881272_1000332508.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 145,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168896825_1000332509.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168896825_1000332509.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 147,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168909095_1000332510.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168909095_1000332510.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 153,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168925991_1000332513.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168925991_1000332513.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 158,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168951198_1000332516.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168951198_1000332516.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 160,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/4/1781168960788_1000332517.webp",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/4/1781168960788_1000332517.webp"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 162,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/5/1781242342723_1000332886.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/5/1781242342723_1000332886.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 181,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/5/1781242376608_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/5/1781242376608_1000170041.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 198,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/5/1781242416531_1000260550.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/5/1781242416531_1000260550.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 200,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/5/1781242438176_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/5/1781242438176_1000170085.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 204,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/6/1781242679720_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/6/1781242679720_1000170041.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 207,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/6/1781242715527_1000170079.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/6/1781242715527_1000170079.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 209,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/6/1781242735371_1000260550.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/6/1781242735371_1000260550.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 212,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/6/1781242755497_1000170083.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/6/1781242755497_1000170083.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 222,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/6/1781242782622_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/6/1781242782622_1000170085.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 239,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/6/1781242834278_1000332407.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/6/1781242834278_1000332407.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 241,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781244902973_1000332920.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781244902973_1000332920.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 242,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781244923671_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781244923671_1000170041.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 243,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781244953265_1000170077.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781244953265_1000170077.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 244,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781244968245_1000170079.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781244968245_1000170079.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 245,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781244982304_1000260550.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781244982304_1000260550.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 246,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781244999435_1000170083.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781244999435_1000170083.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 247,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781245016167_1000210484.webp",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781245016167_1000210484.webp"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 248,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/10/1781245029896_1000332903.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/10/1781245029896_1000332903.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 332,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/9/1781244879728_1000332922.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/9/1781244879728_1000332922.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 340,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/9/1781244888481_1000332925.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/9/1781244888481_1000332925.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 384,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781243726554_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781243726554_1000170085.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 387,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781243749304_1000170119.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781243749304_1000170119.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 388,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781243774417_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781243774417_1000170041.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 389,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781243786125_1000332890.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781243786125_1000332890.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 399,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781244389604_1000332905.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781244389604_1000332905.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 402,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781244050502_1000170110.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781244050502_1000170110.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 405,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781244142894_1000332444.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781244142894_1000332444.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 408,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781244167569_1000260550.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781244167569_1000260550.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 409,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781244207029_1000332495.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781244207029_1000332495.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 411,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781244020053_1000332903.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781244020053_1000332903.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 414,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781243887522_1000332894.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781243887522_1000332894.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 416,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/7/1781243862588_1000170083.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/7/1781243862588_1000170083.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 421,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244498164_1000332495.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244498164_1000332495.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 423,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244481450_1000332886.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244481450_1000332886.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 426,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244464747_1000307868.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244464747_1000307868.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 428,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244730427_1000332921.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244730427_1000332921.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 438,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244514109_1000332891.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244514109_1000332891.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 440,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244533303_1000170041.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244533303_1000170041.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 449,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244578909_1000170077.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244578909_1000170077.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 450,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244602675_1000332494.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244602675_1000332494.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 451,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244741284_1000332920.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244741284_1000332920.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 454,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244449176_1000260550.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244449176_1000260550.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 460,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/8/1781244644118_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/8/1781244644118_1000170085.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 530,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/11/1781241461479_1000332503.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/11/1781241461479_1000332503.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 540,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/11/1781241411994_1000332883.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/11/1781241411994_1000332883.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 633,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243310816_1000332898.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243310816_1000332898.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 634,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243384177_1000332888.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243384177_1000332888.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 635,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243058188_1000332894.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243058188_1000332894.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 636,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243637342_1000332901.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243637342_1000332901.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 637,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243075094_1000332890.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243075094_1000332890.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 638,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243089210_1000332891.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243089210_1000332891.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 639,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243103048_1000332892.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243103048_1000332892.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 640,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/12/1781243162381_1000332897.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/12/1781243162381_1000332897.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 672,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/16/1781245173008_1000332931.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/16/1781245173008_1000332931.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 673,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/16/1781245181934_1000332928.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/16/1781245181934_1000332928.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 674,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/16/1781245189723_1000332934.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/16/1781245189723_1000332934.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 675,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/16/1781245196651_1000332937.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/16/1781245196651_1000332937.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 735,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/17/1781245386492_1000332938.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/17/1781245386492_1000332938.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 736,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/17/1781245379014_1000332939.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/17/1781245379014_1000332939.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 835,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/18/1781245510959_1000332945.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/18/1781245510959_1000332945.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 836,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/18/1781245501103_1000332942.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/18/1781245501103_1000332942.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1037,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/20/1781245541552_1000170110.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/20/1781245541552_1000170110.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1038,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/20/1781245555320_1000332510.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/20/1781245555320_1000332510.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1039,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/20/1781245628937_1000332950.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/20/1781245628937_1000332950.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1040,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/20/1781245637808_1000332953.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/20/1781245637808_1000332953.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1116,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/21/1781245823309_1000332956.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/21/1781245823309_1000332956.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1117,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/21/1781245835468_1000332959.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/21/1781245835468_1000332959.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1118,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/21/1781245843784_1000332962.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/21/1781245843784_1000332962.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1119,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/21/1781245852977_1000332965.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/21/1781245852977_1000332965.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1120,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/21/1781245864878_1000332968.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/21/1781245864878_1000332968.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1238,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246143288_1000332971.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246143288_1000332971.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1239,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246153398_1000332974.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246153398_1000332974.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1240,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246164808_1000332977.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246164808_1000332977.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1241,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246172509_1000332980.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246172509_1000332980.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1242,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246180951_1000332983.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246180951_1000332983.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1243,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246189768_1000332986.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246189768_1000332986.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1244,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246197985_1000333000.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246197985_1000333000.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1245,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246206170_1000333003.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246206170_1000333003.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1246,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246215323_1000333006.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246215323_1000333006.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1247,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246225583_1000333009.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246225583_1000333009.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1248,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246234157_1000333012.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246234157_1000333012.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1249,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/22/1781246243181_1000333015.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/22/1781246243181_1000333015.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1419,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/24/1781155783643_1000332424.png",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/24/1781155783643_1000332424.png"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1423,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/24/1781155830853_1000307866.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/24/1781155830853_1000307866.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1429,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/24/1781155877922_1000170085.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/24/1781155877922_1000170085.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1432,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/24/1781155918216_1000307868.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/24/1781155918216_1000307868.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1433,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/24/1781155934943_1000307870.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/24/1781155934943_1000307870.jpg"
+    },
+    {
+      "table": "pyq_questions",
+      "column": "image_url",
+      "id": 1440,
+      "before": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/pyq-images/24/1781155956350_1000307872.jpg",
+      "after": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/pyq-images/24/1781155956350_1000307872.jpg"
+    },
+    {
+      "table": "live_tests",
+      "column": "question_snapshot",
+      "id": 20,
+      "before": [
+        {
+          "id": 206,
+          "options": [
+            {
+              "id": 1,
+              "text": "Angle of 45 degrees"
+            },
+            {
+              "id": 2,
+              "text": "Angle of 120 degrees"
+            },
+            {
+              "id": 3,
+              "text": "Angle of 90 degrees"
+            },
+            {
+              "id": 4,
+              "text": "None of the above"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "medium",
+          "question_text": "What is a 'right' angle?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 461,
+          "options": [
+            {
+              "id": 1,
+              "text": "Charminar, Hyderabad"
+            },
+            {
+              "id": 2,
+              "text": "Konark Sun Temple, Odisha"
+            },
+            {
+              "id": 3,
+              "text": "Red Fort, Delhi"
+            },
+            {
+              "id": 4,
+              "text": "Bagh caves"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "medium",
+          "question_text": "Which of the following sites is famous for prehistoric rock paintings?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 234,
+          "options": [
+            {
+              "id": 1,
+              "text": "Santoor"
+            },
+            {
+              "id": 2,
+              "text": "Tabla"
+            },
+            {
+              "id": 3,
+              "text": "Shehnai"
+            },
+            {
+              "id": 4,
+              "text": "Violin"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "For which musical instrument is Ustad Bismilla Khan Known?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 227,
+          "options": [
+            {
+              "id": 1,
+              "text": "APJ Abdul Kalam"
+            },
+            {
+              "id": 2,
+              "text": "Pandit Jawaharlal Nehru"
+            },
+            {
+              "id": 3,
+              "text": "Amartya Sen"
+            },
+            {
+              "id": 4,
+              "text": "Shashi Tharoor"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The inspiring book 'The Argumentative Indian' was written by:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 613,
+          "options": [
+            {
+              "id": 1,
+              "text": "Square with smooth even shading"
+            },
+            {
+              "id": 2,
+              "text": "Square filled with repeated vertical straight lines"
+            },
+            {
+              "id": 3,
+              "text": "Square filled with irregular broken lines, knots and cracks"
+            },
+            {
+              "id": 4,
+              "text": "Square filled with clean geometric dots in a grid"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781153016793_1000332440.png",
+          "created_at": "2025-11-20T05:34:41.928838+00:00",
+          "difficulty": "easy",
+          "question_text": "In the image, four squares show different surface treatments. Which square best represents a rough bark texture of a tree using only visual texture (drawn marks)?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 713,
+          "options": [
+            {
+              "id": 1,
+              "text": "Charcoal"
+            },
+            {
+              "id": 2,
+              "text": "Pen"
+            },
+            {
+              "id": 3,
+              "text": "Stylus"
+            },
+            {
+              "id": 4,
+              "text": "Fan Brush"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "easy",
+          "question_text": "Which of the following is not a tool for drawing?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 394,
+          "options": [
+            {
+              "id": 1,
+              "text": "Herbert Baker"
+            },
+            {
+              "id": 2,
+              "text": "Edwin Lutyens"
+            },
+            {
+              "id": 3,
+              "text": "Le Corbusier"
+            },
+            {
+              "id": 4,
+              "text": "Henry Irwin"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The official residence of the President of India, 'Rashtrapati Bhavan', was designed by:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 348,
+          "options": [
+            {
+              "id": 1,
+              "text": "Anish Kapoor"
+            },
+            {
+              "id": 2,
+              "text": "Subodh Gupta"
+            },
+            {
+              "id": 3,
+              "text": "Jitish Kallat"
+            },
+            {
+              "id": 4,
+              "text": "Atul Dodiya"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Which Indian artist is known for his large-scale installations using everyday steel utensils?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 7,
+          "options": [
+            {
+              "id": 1,
+              "text": "Both use advanced molding techniques"
+            },
+            {
+              "id": 2,
+              "text": "Both use clay as the primary material"
+            },
+            {
+              "id": 3,
+              "text": "Both focus only on abstract designs"
+            },
+            {
+              "id": 4,
+              "text": "Both are made exclusively for trade"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "What similarities and differences do you find between the terracotta art of the Harappan civilization and today’s terracotta art? Which is a similarity?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 704,
+          "options": [
+            {
+              "id": 1,
+              "text": "Blue, Green, Violet"
+            },
+            {
+              "id": 2,
+              "text": "Red, Orange, Yellow"
+            },
+            {
+              "id": 3,
+              "text": "Black and White"
+            },
+            {
+              "id": 4,
+              "text": "Green and Orange"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "easy",
+          "question_text": "Warm colours are",
+          "correct_option_id": 2
+        },
+        {
+          "id": 661,
+          "options": [
+            {
+              "id": 1,
+              "text": "Impressionism"
+            },
+            {
+              "id": 2,
+              "text": "Fauvism"
+            },
+            {
+              "id": 3,
+              "text": "Realism"
+            },
+            {
+              "id": 4,
+              "text": "Cubism"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2026-04-08T03:22:28.925232+00:00",
+          "difficulty": "medium",
+          "question_text": "Which movement in art history, led by Henri Matisse, used “wild” and unnatural colors to express emotion?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 376,
+          "options": [
+            {
+              "id": 1,
+              "text": "Haridwar"
+            },
+            {
+              "id": 2,
+              "text": "Ujjain"
+            },
+            {
+              "id": 3,
+              "text": "Nashik"
+            },
+            {
+              "id": 4,
+              "text": "Varanasi"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Kumbh Mela', the largest peaceful gathering in the world, is held at four locations. Which of these is NOT one of them?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 300,
+          "options": [
+            {
+              "id": 1,
+              "text": "Futurism"
+            },
+            {
+              "id": 2,
+              "text": "Dadaism"
+            },
+            {
+              "id": 3,
+              "text": "Surrealism"
+            },
+            {
+              "id": 4,
+              "text": "Cubism"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The art movement that sought to depict the dream world and the subconscious was:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 32,
+          "options": [
+            {
+              "id": 1,
+              "text": "Lenin"
+            },
+            {
+              "id": 2,
+              "text": "George Bush"
+            },
+            {
+              "id": 3,
+              "text": "Picasso"
+            },
+            {
+              "id": 4,
+              "text": "Nehru"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "He is a world famous artist",
+          "correct_option_id": 3
+        },
+        {
+          "id": 114,
+          "options": [
+            {
+              "id": 1,
+              "text": "Brihadeshwara Temple, Thanjavur"
+            },
+            {
+              "id": 2,
+              "text": "Sun Temple, Konark"
+            },
+            {
+              "id": 3,
+              "text": "Sun Temple, Modhera"
+            },
+            {
+              "id": 4,
+              "text": "Virupaksha Temple, Hampi"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781147586449_1000210566.jpg",
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Identify the following temple ?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 650,
+          "options": [
+            {
+              "id": 1,
+              "text": "Colour "
+            },
+            {
+              "id": 2,
+              "text": "Texture "
+            },
+            {
+              "id": 3,
+              "text": "Depth"
+            },
+            {
+              "id": 4,
+              "text": "Light "
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2026-03-18T02:06:00.525118+00:00",
+          "difficulty": "medium",
+          "question_text": "'Perspective' in a 2D painting is used to create the illusion of:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 119,
+          "options": [
+            {
+              "id": 1,
+              "text": "Homes"
+            },
+            {
+              "id": 2,
+              "text": "Crockery"
+            },
+            {
+              "id": 3,
+              "text": "Dresses that can be used inside a house."
+            },
+            {
+              "id": 4,
+              "text": "Software"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Interior Designer designs...",
+          "correct_option_id": 1
+        },
+        {
+          "id": 429,
+          "options": [
+            {
+              "id": 1,
+              "text": "Abstract geometric patterns"
+            },
+            {
+              "id": 2,
+              "text": "Scenes from daily life"
+            },
+            {
+              "id": 3,
+              "text": "A Buddhist deity, scene, or mandala"
+            },
+            {
+              "id": 4,
+              "text": "Calligraphic mantras"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Thangka' is a Tibetan Buddhist painting on cotton or silk appliqué, usually depicting:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 263,
+          "options": [
+            {
+              "id": 1,
+              "text": "Edgar Degas"
+            },
+            {
+              "id": 2,
+              "text": "Pierre-Auguste Renoir"
+            },
+            {
+              "id": 3,
+              "text": "Claude Monet"
+            },
+            {
+              "id": 4,
+              "text": "Édouard Manet"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Which French artist was a pioneer of the Impressionist movement and is famous for his series of paintings of water lilies?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 426,
+          "options": [
+            {
+              "id": 1,
+              "text": "Michelangelo"
+            },
+            {
+              "id": 2,
+              "text": "Leonardo da Vinci"
+            },
+            {
+              "id": 3,
+              "text": "Albrecht Dürer"
+            },
+            {
+              "id": 4,
+              "text": "Raphael"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Vitruvian Man' is a famous drawing with explanatory notes by which artist?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 354,
+          "options": [
+            {
+              "id": 1,
+              "text": "Sanjay Leela Bhansali"
+            },
+            {
+              "id": 2,
+              "text": "Ashutosh Gowariker"
+            },
+            {
+              "id": 3,
+              "text": "Karan Johar"
+            },
+            {
+              "id": 4,
+              "text": "Farhan Akhtar"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The film 'Lagaan' (2001), which was nominated for the Academy Award for Best Foreign Language Film, was directed by:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 240,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ramayana"
+            },
+            {
+              "id": 2,
+              "text": "Mahabharata"
+            },
+            {
+              "id": 3,
+              "text": "Buddhacharita"
+            },
+            {
+              "id": 4,
+              "text": "Garuda Puran"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Chota Bheem, a fictional character is inspired by which Indian text:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 706,
+          "options": [
+            {
+              "id": 1,
+              "text": "Red, Yellow, Blue"
+            },
+            {
+              "id": 2,
+              "text": "Green, Orange, Purple"
+            },
+            {
+              "id": 3,
+              "text": "Black, White, Grey"
+            },
+            {
+              "id": 4,
+              "text": "Pink, Brown, Violet"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "easy",
+          "question_text": "Primary colours are..........",
+          "correct_option_id": 1
+        },
+        {
+          "id": 260,
+          "options": [
+            {
+              "id": 1,
+              "text": "The gods of the Hindu pantheon"
+            },
+            {
+              "id": 2,
+              "text": "The Pandava brothers and Draupadi"
+            },
+            {
+              "id": 3,
+              "text": "The nine planets (Navagraha)"
+            },
+            {
+              "id": 4,
+              "text": "The different avatars of Vishnu"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The rock-cut Rathas (chariots) at Mahabalipuram, a UNESCO World Heritage Site, are named after:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 272,
+          "options": [
+            {
+              "id": 1,
+              "text": "Jean-Antoine Houdon"
+            },
+            {
+              "id": 2,
+              "text": "Auguste Rodin"
+            },
+            {
+              "id": 3,
+              "text": "Camille Claudel"
+            },
+            {
+              "id": 4,
+              "text": "Aristide Maillol"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "\"The Thinker\" is a famous bronze sculpture created by which French artist?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 207,
+          "options": [
+            {
+              "id": 1,
+              "text": "Style of writing"
+            },
+            {
+              "id": 2,
+              "text": "Font"
+            },
+            {
+              "id": 3,
+              "text": "Script"
+            },
+            {
+              "id": 4,
+              "text": "Language"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Devnagari\" is a:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 181,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ellora Caves"
+            },
+            {
+              "id": 2,
+              "text": "Bagh Caves"
+            },
+            {
+              "id": 3,
+              "text": "Ajanta Caves"
+            },
+            {
+              "id": 4,
+              "text": "Sittanvasal Caves"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The logo of Directorate of Art, Mumbai has been inspired from drawings at:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 336,
+          "options": [
+            {
+              "id": 1,
+              "text": "Applying paint very thinly in transparent layers"
+            },
+            {
+              "id": 2,
+              "text": "Applying paint thickly so that it stands out from the surface"
+            },
+            {
+              "id": 3,
+              "text": "Scratching through a layer of paint to reveal the color underneath"
+            },
+            {
+              "id": 4,
+              "text": "Mixing paint with sand to create texture"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The technique of 'impasto' in painting involves:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 438,
+          "options": [
+            {
+              "id": 1,
+              "text": "Indian folk dance"
+            },
+            {
+              "id": 2,
+              "text": "Indian classical dance"
+            },
+            {
+              "id": 3,
+              "text": "International ballet"
+            },
+            {
+              "id": 4,
+              "text": "Modern contemporary dance"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Khajuraho Dance Festival' is held annually against the backdrop of the famous Khajuraho temples, showcasing various forms of:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 483,
+          "options": [
+            {
+              "id": 1,
+              "text": "Objects in the distance are drawn lighter and smaller"
+            },
+            {
+              "id": 2,
+              "text": "Objects in the distance are drawn darker and larger"
+            },
+            {
+              "id": 3,
+              "text": "Foreground objects are drawn without any details"
+            },
+            {
+              "id": 4,
+              "text": "Using only bright colors for all objects"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "easy",
+          "question_text": "Which of the following helps to create depth in a landscape drawing?",
+          "correct_option_id": 1
+        },
+        {
+          "id": 389,
+          "options": [
+            {
+              "id": 1,
+              "text": "Towering Shikhara"
+            },
+            {
+              "id": 2,
+              "text": "Circular plan with 64 chambers"
+            },
+            {
+              "id": 3,
+              "text": "Underground sanctum"
+            },
+            {
+              "id": 4,
+              "text": "Construction entirely of iron"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Chausath Yogini Temple' near Jabalpur is unique for its:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 75,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bhikkus"
+            },
+            {
+              "id": 2,
+              "text": "Yogis"
+            },
+            {
+              "id": 3,
+              "text": "Tirthankars"
+            },
+            {
+              "id": 4,
+              "text": "Sanyasi's"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Jain religion have",
+          "correct_option_id": 3
+        },
+        {
+          "id": 655,
+          "options": [
+            {
+              "id": 1,
+              "text": "1857"
+            },
+            {
+              "id": 2,
+              "text": "1900"
+            },
+            {
+              "id": 3,
+              "text": "1950"
+            },
+            {
+              "id": 4,
+              "text": "1958"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2026-04-04T09:05:38.984309+00:00",
+          "difficulty": "medium",
+          "question_text": "When was the Applied Art Department of Sir J. J. School of Art established?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 707,
+          "options": [
+            {
+              "id": 1,
+              "text": "One Square and four circle"
+            },
+            {
+              "id": 2,
+              "text": "Symmetrical Balance"
+            },
+            {
+              "id": 3,
+              "text": "Asymmetrical Balance"
+            },
+            {
+              "id": 4,
+              "text": "Pattern"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781151005107_1000332424.png",
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "medium",
+          "question_text": "The arrangement of elements in the Shown image is........ ",
+          "correct_option_id": 3
+        },
+        {
+          "id": 636,
+          "options": [
+            {
+              "id": 1,
+              "text": "66mm × 146mm"
+            },
+            {
+              "id": 2,
+              "text": "66mm × 150mm"
+            },
+            {
+              "id": 3,
+              "text": "66mm × 135mm"
+            },
+            {
+              "id": 4,
+              "text": "75mm × 150mm"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://artisticvickey-v3.s3.ap-south-2.amazonaws.com/mock-test-images/1/1781150689033_1000279209.jpg",
+          "created_at": "2026-03-12T11:47:30.340327+00:00",
+          "difficulty": "medium",
+          "question_text": "What are the dimensions of the ₹200 banknote?",
+          "correct_option_id": 1
+        },
+        {
+          "id": 287,
+          "options": [
+            {
+              "id": 1,
+              "text": "The space between lines of text"
+            },
+            {
+              "id": 2,
+              "text": "The process of adjusting the space between individual letters"
+            },
+            {
+              "id": 3,
+              "text": "The thickness of a letter's stroke"
+            },
+            {
+              "id": 4,
+              "text": "A style of decorative capital letters"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "What is 'kerning' in typography?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 475,
+          "options": [
+            {
+              "id": 1,
+              "text": "Unity"
+            },
+            {
+              "id": 2,
+              "text": "Balance"
+            },
+            {
+              "id": 3,
+              "text": "Rhythm"
+            },
+            {
+              "id": 4,
+              "text": "Contrast"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "easy",
+          "question_text": "Which principle of design is best described as \"a sense of wholeness when all parts of the artwork work together\"?",
+          "correct_option_id": 1
+        },
+        {
+          "id": 218,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bhunga"
+            },
+            {
+              "id": 2,
+              "text": "Warli"
+            },
+            {
+              "id": 3,
+              "text": "Bastar"
+            },
+            {
+              "id": 4,
+              "text": "Tropical"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Traditional clay houses in Gujarat are called",
+          "correct_option_id": 1
+        },
+        {
+          "id": 448,
+          "options": [
+            {
+              "id": 1,
+              "text": "Holi"
+            },
+            {
+              "id": 2,
+              "text": "Navaratri"
+            },
+            {
+              "id": 3,
+              "text": "Diwali"
+            },
+            {
+              "id": 4,
+              "text": "Dussehra"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Which Indian festival is known as the \"Festival of Lights\"?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 355,
+          "options": [
+            {
+              "id": 1,
+              "text": "The sound editing"
+            },
+            {
+              "id": 2,
+              "text": "The sequence of shots"
+            },
+            {
+              "id": 3,
+              "text": "Everything that appears before the camera and its arrangement"
+            },
+            {
+              "id": 4,
+              "text": "The camera movement"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "What does the term 'mise-en-scène' mean in film studies?",
+          "correct_option_id": 3
+        }
+      ],
+      "after": [
+        {
+          "id": 206,
+          "options": [
+            {
+              "id": 1,
+              "text": "Angle of 45 degrees"
+            },
+            {
+              "id": 2,
+              "text": "Angle of 120 degrees"
+            },
+            {
+              "id": 3,
+              "text": "Angle of 90 degrees"
+            },
+            {
+              "id": 4,
+              "text": "None of the above"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "medium",
+          "question_text": "What is a 'right' angle?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 461,
+          "options": [
+            {
+              "id": 1,
+              "text": "Charminar, Hyderabad"
+            },
+            {
+              "id": 2,
+              "text": "Konark Sun Temple, Odisha"
+            },
+            {
+              "id": 3,
+              "text": "Red Fort, Delhi"
+            },
+            {
+              "id": 4,
+              "text": "Bagh caves"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "medium",
+          "question_text": "Which of the following sites is famous for prehistoric rock paintings?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 234,
+          "options": [
+            {
+              "id": 1,
+              "text": "Santoor"
+            },
+            {
+              "id": 2,
+              "text": "Tabla"
+            },
+            {
+              "id": 3,
+              "text": "Shehnai"
+            },
+            {
+              "id": 4,
+              "text": "Violin"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "For which musical instrument is Ustad Bismilla Khan Known?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 227,
+          "options": [
+            {
+              "id": 1,
+              "text": "APJ Abdul Kalam"
+            },
+            {
+              "id": 2,
+              "text": "Pandit Jawaharlal Nehru"
+            },
+            {
+              "id": 3,
+              "text": "Amartya Sen"
+            },
+            {
+              "id": 4,
+              "text": "Shashi Tharoor"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The inspiring book 'The Argumentative Indian' was written by:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 613,
+          "options": [
+            {
+              "id": 1,
+              "text": "Square with smooth even shading"
+            },
+            {
+              "id": 2,
+              "text": "Square filled with repeated vertical straight lines"
+            },
+            {
+              "id": 3,
+              "text": "Square filled with irregular broken lines, knots and cracks"
+            },
+            {
+              "id": 4,
+              "text": "Square filled with clean geometric dots in a grid"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781153016793_1000332440.png",
+          "created_at": "2025-11-20T05:34:41.928838+00:00",
+          "difficulty": "easy",
+          "question_text": "In the image, four squares show different surface treatments. Which square best represents a rough bark texture of a tree using only visual texture (drawn marks)?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 713,
+          "options": [
+            {
+              "id": 1,
+              "text": "Charcoal"
+            },
+            {
+              "id": 2,
+              "text": "Pen"
+            },
+            {
+              "id": 3,
+              "text": "Stylus"
+            },
+            {
+              "id": 4,
+              "text": "Fan Brush"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "easy",
+          "question_text": "Which of the following is not a tool for drawing?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 394,
+          "options": [
+            {
+              "id": 1,
+              "text": "Herbert Baker"
+            },
+            {
+              "id": 2,
+              "text": "Edwin Lutyens"
+            },
+            {
+              "id": 3,
+              "text": "Le Corbusier"
+            },
+            {
+              "id": 4,
+              "text": "Henry Irwin"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The official residence of the President of India, 'Rashtrapati Bhavan', was designed by:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 348,
+          "options": [
+            {
+              "id": 1,
+              "text": "Anish Kapoor"
+            },
+            {
+              "id": 2,
+              "text": "Subodh Gupta"
+            },
+            {
+              "id": 3,
+              "text": "Jitish Kallat"
+            },
+            {
+              "id": 4,
+              "text": "Atul Dodiya"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Which Indian artist is known for his large-scale installations using everyday steel utensils?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 7,
+          "options": [
+            {
+              "id": 1,
+              "text": "Both use advanced molding techniques"
+            },
+            {
+              "id": 2,
+              "text": "Both use clay as the primary material"
+            },
+            {
+              "id": 3,
+              "text": "Both focus only on abstract designs"
+            },
+            {
+              "id": 4,
+              "text": "Both are made exclusively for trade"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "What similarities and differences do you find between the terracotta art of the Harappan civilization and today’s terracotta art? Which is a similarity?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 704,
+          "options": [
+            {
+              "id": 1,
+              "text": "Blue, Green, Violet"
+            },
+            {
+              "id": 2,
+              "text": "Red, Orange, Yellow"
+            },
+            {
+              "id": 3,
+              "text": "Black and White"
+            },
+            {
+              "id": 4,
+              "text": "Green and Orange"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "easy",
+          "question_text": "Warm colours are",
+          "correct_option_id": 2
+        },
+        {
+          "id": 661,
+          "options": [
+            {
+              "id": 1,
+              "text": "Impressionism"
+            },
+            {
+              "id": 2,
+              "text": "Fauvism"
+            },
+            {
+              "id": 3,
+              "text": "Realism"
+            },
+            {
+              "id": 4,
+              "text": "Cubism"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2026-04-08T03:22:28.925232+00:00",
+          "difficulty": "medium",
+          "question_text": "Which movement in art history, led by Henri Matisse, used “wild” and unnatural colors to express emotion?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 376,
+          "options": [
+            {
+              "id": 1,
+              "text": "Haridwar"
+            },
+            {
+              "id": 2,
+              "text": "Ujjain"
+            },
+            {
+              "id": 3,
+              "text": "Nashik"
+            },
+            {
+              "id": 4,
+              "text": "Varanasi"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Kumbh Mela', the largest peaceful gathering in the world, is held at four locations. Which of these is NOT one of them?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 300,
+          "options": [
+            {
+              "id": 1,
+              "text": "Futurism"
+            },
+            {
+              "id": 2,
+              "text": "Dadaism"
+            },
+            {
+              "id": 3,
+              "text": "Surrealism"
+            },
+            {
+              "id": 4,
+              "text": "Cubism"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The art movement that sought to depict the dream world and the subconscious was:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 32,
+          "options": [
+            {
+              "id": 1,
+              "text": "Lenin"
+            },
+            {
+              "id": 2,
+              "text": "George Bush"
+            },
+            {
+              "id": 3,
+              "text": "Picasso"
+            },
+            {
+              "id": 4,
+              "text": "Nehru"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "He is a world famous artist",
+          "correct_option_id": 3
+        },
+        {
+          "id": 114,
+          "options": [
+            {
+              "id": 1,
+              "text": "Brihadeshwara Temple, Thanjavur"
+            },
+            {
+              "id": 2,
+              "text": "Sun Temple, Konark"
+            },
+            {
+              "id": 3,
+              "text": "Sun Temple, Modhera"
+            },
+            {
+              "id": 4,
+              "text": "Virupaksha Temple, Hampi"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781147586449_1000210566.jpg",
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Identify the following temple ?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 650,
+          "options": [
+            {
+              "id": 1,
+              "text": "Colour "
+            },
+            {
+              "id": 2,
+              "text": "Texture "
+            },
+            {
+              "id": 3,
+              "text": "Depth"
+            },
+            {
+              "id": 4,
+              "text": "Light "
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2026-03-18T02:06:00.525118+00:00",
+          "difficulty": "medium",
+          "question_text": "'Perspective' in a 2D painting is used to create the illusion of:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 119,
+          "options": [
+            {
+              "id": 1,
+              "text": "Homes"
+            },
+            {
+              "id": 2,
+              "text": "Crockery"
+            },
+            {
+              "id": 3,
+              "text": "Dresses that can be used inside a house."
+            },
+            {
+              "id": 4,
+              "text": "Software"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Interior Designer designs...",
+          "correct_option_id": 1
+        },
+        {
+          "id": 429,
+          "options": [
+            {
+              "id": 1,
+              "text": "Abstract geometric patterns"
+            },
+            {
+              "id": 2,
+              "text": "Scenes from daily life"
+            },
+            {
+              "id": 3,
+              "text": "A Buddhist deity, scene, or mandala"
+            },
+            {
+              "id": 4,
+              "text": "Calligraphic mantras"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Thangka' is a Tibetan Buddhist painting on cotton or silk appliqué, usually depicting:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 263,
+          "options": [
+            {
+              "id": 1,
+              "text": "Edgar Degas"
+            },
+            {
+              "id": 2,
+              "text": "Pierre-Auguste Renoir"
+            },
+            {
+              "id": 3,
+              "text": "Claude Monet"
+            },
+            {
+              "id": 4,
+              "text": "Édouard Manet"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Which French artist was a pioneer of the Impressionist movement and is famous for his series of paintings of water lilies?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 426,
+          "options": [
+            {
+              "id": 1,
+              "text": "Michelangelo"
+            },
+            {
+              "id": 2,
+              "text": "Leonardo da Vinci"
+            },
+            {
+              "id": 3,
+              "text": "Albrecht Dürer"
+            },
+            {
+              "id": 4,
+              "text": "Raphael"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Vitruvian Man' is a famous drawing with explanatory notes by which artist?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 354,
+          "options": [
+            {
+              "id": 1,
+              "text": "Sanjay Leela Bhansali"
+            },
+            {
+              "id": 2,
+              "text": "Ashutosh Gowariker"
+            },
+            {
+              "id": 3,
+              "text": "Karan Johar"
+            },
+            {
+              "id": 4,
+              "text": "Farhan Akhtar"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The film 'Lagaan' (2001), which was nominated for the Academy Award for Best Foreign Language Film, was directed by:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 240,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ramayana"
+            },
+            {
+              "id": 2,
+              "text": "Mahabharata"
+            },
+            {
+              "id": 3,
+              "text": "Buddhacharita"
+            },
+            {
+              "id": 4,
+              "text": "Garuda Puran"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Chota Bheem, a fictional character is inspired by which Indian text:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 706,
+          "options": [
+            {
+              "id": 1,
+              "text": "Red, Yellow, Blue"
+            },
+            {
+              "id": 2,
+              "text": "Green, Orange, Purple"
+            },
+            {
+              "id": 3,
+              "text": "Black, White, Grey"
+            },
+            {
+              "id": 4,
+              "text": "Pink, Brown, Violet"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "easy",
+          "question_text": "Primary colours are..........",
+          "correct_option_id": 1
+        },
+        {
+          "id": 260,
+          "options": [
+            {
+              "id": 1,
+              "text": "The gods of the Hindu pantheon"
+            },
+            {
+              "id": 2,
+              "text": "The Pandava brothers and Draupadi"
+            },
+            {
+              "id": 3,
+              "text": "The nine planets (Navagraha)"
+            },
+            {
+              "id": 4,
+              "text": "The different avatars of Vishnu"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The rock-cut Rathas (chariots) at Mahabalipuram, a UNESCO World Heritage Site, are named after:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 272,
+          "options": [
+            {
+              "id": 1,
+              "text": "Jean-Antoine Houdon"
+            },
+            {
+              "id": 2,
+              "text": "Auguste Rodin"
+            },
+            {
+              "id": 3,
+              "text": "Camille Claudel"
+            },
+            {
+              "id": 4,
+              "text": "Aristide Maillol"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "\"The Thinker\" is a famous bronze sculpture created by which French artist?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 207,
+          "options": [
+            {
+              "id": 1,
+              "text": "Style of writing"
+            },
+            {
+              "id": 2,
+              "text": "Font"
+            },
+            {
+              "id": 3,
+              "text": "Script"
+            },
+            {
+              "id": 4,
+              "text": "Language"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Devnagari\" is a:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 181,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ellora Caves"
+            },
+            {
+              "id": 2,
+              "text": "Bagh Caves"
+            },
+            {
+              "id": 3,
+              "text": "Ajanta Caves"
+            },
+            {
+              "id": 4,
+              "text": "Sittanvasal Caves"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The logo of Directorate of Art, Mumbai has been inspired from drawings at:",
+          "correct_option_id": 3
+        },
+        {
+          "id": 336,
+          "options": [
+            {
+              "id": 1,
+              "text": "Applying paint very thinly in transparent layers"
+            },
+            {
+              "id": 2,
+              "text": "Applying paint thickly so that it stands out from the surface"
+            },
+            {
+              "id": 3,
+              "text": "Scratching through a layer of paint to reveal the color underneath"
+            },
+            {
+              "id": 4,
+              "text": "Mixing paint with sand to create texture"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The technique of 'impasto' in painting involves:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 438,
+          "options": [
+            {
+              "id": 1,
+              "text": "Indian folk dance"
+            },
+            {
+              "id": 2,
+              "text": "Indian classical dance"
+            },
+            {
+              "id": 3,
+              "text": "International ballet"
+            },
+            {
+              "id": 4,
+              "text": "Modern contemporary dance"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Khajuraho Dance Festival' is held annually against the backdrop of the famous Khajuraho temples, showcasing various forms of:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 483,
+          "options": [
+            {
+              "id": 1,
+              "text": "Objects in the distance are drawn lighter and smaller"
+            },
+            {
+              "id": 2,
+              "text": "Objects in the distance are drawn darker and larger"
+            },
+            {
+              "id": 3,
+              "text": "Foreground objects are drawn without any details"
+            },
+            {
+              "id": 4,
+              "text": "Using only bright colors for all objects"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "easy",
+          "question_text": "Which of the following helps to create depth in a landscape drawing?",
+          "correct_option_id": 1
+        },
+        {
+          "id": 389,
+          "options": [
+            {
+              "id": 1,
+              "text": "Towering Shikhara"
+            },
+            {
+              "id": 2,
+              "text": "Circular plan with 64 chambers"
+            },
+            {
+              "id": 3,
+              "text": "Underground sanctum"
+            },
+            {
+              "id": 4,
+              "text": "Construction entirely of iron"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "The 'Chausath Yogini Temple' near Jabalpur is unique for its:",
+          "correct_option_id": 2
+        },
+        {
+          "id": 75,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bhikkus"
+            },
+            {
+              "id": 2,
+              "text": "Yogis"
+            },
+            {
+              "id": 3,
+              "text": "Tirthankars"
+            },
+            {
+              "id": 4,
+              "text": "Sanyasi's"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Jain religion have",
+          "correct_option_id": 3
+        },
+        {
+          "id": 655,
+          "options": [
+            {
+              "id": 1,
+              "text": "1857"
+            },
+            {
+              "id": 2,
+              "text": "1900"
+            },
+            {
+              "id": 3,
+              "text": "1950"
+            },
+            {
+              "id": 4,
+              "text": "1958"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2026-04-04T09:05:38.984309+00:00",
+          "difficulty": "medium",
+          "question_text": "When was the Applied Art Department of Sir J. J. School of Art established?",
+          "correct_option_id": 4
+        },
+        {
+          "id": 707,
+          "options": [
+            {
+              "id": 1,
+              "text": "One Square and four circle"
+            },
+            {
+              "id": 2,
+              "text": "Symmetrical Balance"
+            },
+            {
+              "id": 3,
+              "text": "Asymmetrical Balance"
+            },
+            {
+              "id": 4,
+              "text": "Pattern"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781151005107_1000332424.png",
+          "created_at": "2025-11-11T04:29:17.633585+00:00",
+          "difficulty": "medium",
+          "question_text": "The arrangement of elements in the Shown image is........ ",
+          "correct_option_id": 3
+        },
+        {
+          "id": 636,
+          "options": [
+            {
+              "id": 1,
+              "text": "66mm × 146mm"
+            },
+            {
+              "id": 2,
+              "text": "66mm × 150mm"
+            },
+            {
+              "id": 3,
+              "text": "66mm × 135mm"
+            },
+            {
+              "id": 4,
+              "text": "75mm × 150mm"
+            }
+          ],
+          "course_id": 1,
+          "image_url": "https://jofgujxmsxubscczjimz.supabase.co/storage/v1/object/public/artisticvicky-assets/mock-test-images/1/1781150689033_1000279209.jpg",
+          "created_at": "2026-03-12T11:47:30.340327+00:00",
+          "difficulty": "medium",
+          "question_text": "What are the dimensions of the ₹200 banknote?",
+          "correct_option_id": 1
+        },
+        {
+          "id": 287,
+          "options": [
+            {
+              "id": 1,
+              "text": "The space between lines of text"
+            },
+            {
+              "id": 2,
+              "text": "The process of adjusting the space between individual letters"
+            },
+            {
+              "id": 3,
+              "text": "The thickness of a letter's stroke"
+            },
+            {
+              "id": 4,
+              "text": "A style of decorative capital letters"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "What is 'kerning' in typography?",
+          "correct_option_id": 2
+        },
+        {
+          "id": 475,
+          "options": [
+            {
+              "id": 1,
+              "text": "Unity"
+            },
+            {
+              "id": 2,
+              "text": "Balance"
+            },
+            {
+              "id": 3,
+              "text": "Rhythm"
+            },
+            {
+              "id": 4,
+              "text": "Contrast"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:55.215256+00:00",
+          "difficulty": "easy",
+          "question_text": "Which principle of design is best described as \"a sense of wholeness when all parts of the artwork work together\"?",
+          "correct_option_id": 1
+        },
+        {
+          "id": 218,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bhunga"
+            },
+            {
+              "id": 2,
+              "text": "Warli"
+            },
+            {
+              "id": 3,
+              "text": "Bastar"
+            },
+            {
+              "id": 4,
+              "text": "Tropical"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Traditional clay houses in Gujarat are called",
+          "correct_option_id": 1
+        },
+        {
+          "id": 448,
+          "options": [
+            {
+              "id": 1,
+              "text": "Holi"
+            },
+            {
+              "id": 2,
+              "text": "Navaratri"
+            },
+            {
+              "id": 3,
+              "text": "Diwali"
+            },
+            {
+              "id": 4,
+              "text": "Dussehra"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "Which Indian festival is known as the \"Festival of Lights\"?",
+          "correct_option_id": 3
+        },
+        {
+          "id": 355,
+          "options": [
+            {
+              "id": 1,
+              "text": "The sound editing"
+            },
+            {
+              "id": 2,
+              "text": "The sequence of shots"
+            },
+            {
+              "id": 3,
+              "text": "Everything that appears before the camera and its arrangement"
+            },
+            {
+              "id": 4,
+              "text": "The camera movement"
+            }
+          ],
+          "course_id": 1,
+          "image_url": null,
+          "created_at": "2025-11-20T05:14:53.943052+00:00",
+          "difficulty": "medium",
+          "question_text": "What does the term 'mise-en-scène' mean in film studies?",
+          "correct_option_id": 3
+        }
+      ]
+    }
+  ],
+  "blockers": [],
+  "keys": [
+    "Courses-images/1780845256784_1000330596.png",
+    "Courses-images/1794233551565_1000405395.png",
+    "Courses-images/1794237444699_1000405460.png",
+    "Courses-images/1794237637987_1000405461.png",
+    "Courses-images/1794237831631_1000405464.jpg",
+    "masterclass-images/1790096059425_1000378216.png",
+    "mock-test-images/1/1781012585654_1000252407.jpg",
+    "mock-test-images/1/1781012642103_1000170085.jpg",
+    "mock-test-images/1/1781147465307_1000170083.jpg",
+    "mock-test-images/1/1781147494776_1000260550.jpg",
+    "mock-test-images/1/1781147536587_1000170079.jpg",
+    "mock-test-images/1/1781147559010_1000170077.jpg",
+    "mock-test-images/1/1781147586449_1000210566.jpg",
+    "mock-test-images/1/1781147607497_1000170110.png",
+    "mock-test-images/1/1781147727829_1000170100.jpg",
+    "mock-test-images/1/1781147800113_1000241303.jpg",
+    "mock-test-images/1/1781147883618_1000279131.jpg",
+    "mock-test-images/1/1781147939157_1000307868.jpg",
+    "mock-test-images/1/1781147992439_1000170041.png",
+    "mock-test-images/1/1781148021272_1000307870.jpg",
+    "mock-test-images/1/1781148048315_1000279129.jpg",
+    "mock-test-images/1/1781148081911_1000279125.jpg",
+    "mock-test-images/1/1781148187421_1000307868.jpg",
+    "mock-test-images/1/1781148241906_1000279128.jpg",
+    "mock-test-images/1/1781148381307_1000307866.jpg",
+    "mock-test-images/1/1781148432905_1000279127.jpg",
+    "mock-test-images/1/1781148476741_1000279124.jpg",
+    "mock-test-images/1/1781148607317_1000332392.jpg",
+    "mock-test-images/1/1781148809369_1000332397.png",
+    "mock-test-images/1/1781148858793_1000307866.jpg",
+    "mock-test-images/1/1781148925738_1000170096.webp",
+    "mock-test-images/1/1781149104219_1000170085.jpg",
+    "mock-test-images/1/1781149176026_1000279208.jpg",
+    "mock-test-images/1/1781149196938_1000302490.jpg",
+    "mock-test-images/1/1781149229330_1000170119.jpg",
+    "mock-test-images/1/1781149897868_1000279207.jpg",
+    "mock-test-images/1/1781149986221_1000170104.jpg",
+    "mock-test-images/1/1781150028823_1000302490.jpg",
+    "mock-test-images/1/1781150244297_1000332407.png",
+    "mock-test-images/1/1781150280703_1000279208.jpg",
+    "mock-test-images/1/1781150689033_1000279209.jpg",
+    "mock-test-images/1/1781150731673_1000307866.jpg",
+    "mock-test-images/1/1781151005107_1000332424.png",
+    "mock-test-images/1/1781151031913_1000302490.jpg",
+    "mock-test-images/1/1781151063058_1000307866.jpg",
+    "mock-test-images/1/1781151339150_1000332428.png",
+    "mock-test-images/1/1781151432823_1000332429.png",
+    "mock-test-images/1/1781151550799_1000332430.png",
+    "mock-test-images/1/1781151665767_1000332431.png",
+    "mock-test-images/1/1781151876697_1000332432.png",
+    "mock-test-images/1/1781152137073_1000332433.png",
+    "mock-test-images/1/1781152507963_1000332435.png",
+    "mock-test-images/1/1781152600806_1000332436.png",
+    "mock-test-images/1/1781153016793_1000332440.png",
+    "mock-test-images/1/1781153232867_1000332444.jpg",
+    "mock-test-images/1/1781153380994_1000307872.jpg",
+    "mock-test-images/1/1781153625087_1000332446.jpg",
+    "mock-test-images/1/1786262376784_1000354485.jpg",
+    "mock-test-images/1/1795098529503_IMG_0398.jpeg",
+    "pyq-images/1/1781156386781_1000170090.jpg",
+    "pyq-images/1/1781156454220_1000170096.webp",
+    "pyq-images/1/1781156470164_1000332444.jpg",
+    "pyq-images/1/1781166402746_1000170100.jpg",
+    "pyq-images/1/1781166438493_1000332397.png",
+    "pyq-images/1/1781166489591_1000170104.jpg",
+    "pyq-images/1/1781166534610_1000332392.jpg",
+    "pyq-images/1/1781166562502_1000170110.png",
+    "pyq-images/1/1781167464440_1000307868.jpg",
+    "pyq-images/1/1781167501952_1000170119.jpg",
+    "pyq-images/1/1781167583351_1000332489.jpg",
+    "pyq-images/10/1781244902973_1000332920.jpg",
+    "pyq-images/10/1781244923671_1000170041.png",
+    "pyq-images/10/1781244953265_1000170077.jpg",
+    "pyq-images/10/1781244968245_1000170079.jpg",
+    "pyq-images/10/1781244982304_1000260550.jpg",
+    "pyq-images/10/1781244999435_1000170083.jpg",
+    "pyq-images/10/1781245016167_1000210484.webp",
+    "pyq-images/10/1781245029896_1000332903.png",
+    "pyq-images/11/1781241411994_1000332883.jpg",
+    "pyq-images/11/1781241461479_1000332503.jpg",
+    "pyq-images/12/1781243058188_1000332894.png",
+    "pyq-images/12/1781243075094_1000332890.jpg",
+    "pyq-images/12/1781243089210_1000332891.jpg",
+    "pyq-images/12/1781243103048_1000332892.jpg",
+    "pyq-images/12/1781243162381_1000332897.jpg",
+    "pyq-images/12/1781243310816_1000332898.jpg",
+    "pyq-images/12/1781243384177_1000332888.jpg",
+    "pyq-images/12/1781243637342_1000332901.jpg",
+    "pyq-images/16/1781245173008_1000332931.jpg",
+    "pyq-images/16/1781245181934_1000332928.jpg",
+    "pyq-images/16/1781245189723_1000332934.jpg",
+    "pyq-images/16/1781245196651_1000332937.jpg",
+    "pyq-images/17/1781245379014_1000332939.jpg",
+    "pyq-images/17/1781245386492_1000332938.jpg",
+    "pyq-images/18/1781245501103_1000332942.jpg",
+    "pyq-images/18/1781245510959_1000332945.jpg",
+    "pyq-images/2/1781156076089_1000252407.jpg",
+    "pyq-images/2/1781156099119_1000170041.png",
+    "pyq-images/2/1781156145862_1000170077.jpg",
+    "pyq-images/2/1781156180460_1000170079.jpg",
+    "pyq-images/2/1781156201238_1000260550.jpg",
+    "pyq-images/2/1781156225036_1000170083.jpg",
+    "pyq-images/2/1781156261022_1000170085.jpg",
+    "pyq-images/2/1781156288036_1000332407.png",
+    "pyq-images/20/1781245541552_1000170110.png",
+    "pyq-images/20/1781245555320_1000332510.jpg",
+    "pyq-images/20/1781245628937_1000332950.jpg",
+    "pyq-images/20/1781245637808_1000332953.jpg",
+    "pyq-images/21/1781245823309_1000332956.jpg",
+    "pyq-images/21/1781245835468_1000332959.jpg",
+    "pyq-images/21/1781245843784_1000332962.jpg",
+    "pyq-images/21/1781245852977_1000332965.jpg",
+    "pyq-images/21/1781245864878_1000332968.jpg",
+    "pyq-images/22/1781246143288_1000332971.jpg",
+    "pyq-images/22/1781246153398_1000332974.jpg",
+    "pyq-images/22/1781246164808_1000332977.jpg",
+    "pyq-images/22/1781246172509_1000332980.jpg",
+    "pyq-images/22/1781246180951_1000332983.jpg",
+    "pyq-images/22/1781246189768_1000332986.jpg",
+    "pyq-images/22/1781246197985_1000333000.jpg",
+    "pyq-images/22/1781246206170_1000333003.jpg",
+    "pyq-images/22/1781246215323_1000333006.jpg",
+    "pyq-images/22/1781246225583_1000333009.jpg",
+    "pyq-images/22/1781246234157_1000333012.jpg",
+    "pyq-images/22/1781246243181_1000333015.jpg",
+    "pyq-images/24/1781155783643_1000332424.png",
+    "pyq-images/24/1781155830853_1000307866.jpg",
+    "pyq-images/24/1781155877922_1000170085.jpg",
+    "pyq-images/24/1781155918216_1000307868.jpg",
+    "pyq-images/24/1781155934943_1000307870.jpg",
+    "pyq-images/24/1781155956350_1000307872.jpg",
+    "pyq-images/3/1781167638817_1000332490.png",
+    "pyq-images/3/1781167702395_1000252494.jpg",
+    "pyq-images/3/1781167756562_1000170083.jpg",
+    "pyq-images/3/1781167861185_1000332494.jpg",
+    "pyq-images/3/1781167875144_1000332495.jpg",
+    "pyq-images/3/1781167887781_1000332496.jpg",
+    "pyq-images/3/1781167981122_1000332499.jpg",
+    "pyq-images/4/1781168029219_1000279208.jpg",
+    "pyq-images/4/1781168089525_1000170041.png",
+    "pyq-images/4/1781168334996_1000332502.png",
+    "pyq-images/4/1781168344012_1000332503.jpg",
+    "pyq-images/4/1781168853143_1000332506.jpg",
+    "pyq-images/4/1781168866365_1000332507.jpg",
+    "pyq-images/4/1781168881272_1000332508.jpg",
+    "pyq-images/4/1781168896825_1000332509.jpg",
+    "pyq-images/4/1781168909095_1000332510.jpg",
+    "pyq-images/4/1781168925991_1000332513.jpg",
+    "pyq-images/4/1781168951198_1000332516.jpg",
+    "pyq-images/4/1781168960788_1000332517.webp",
+    "pyq-images/5/1781242342723_1000332886.jpg",
+    "pyq-images/5/1781242376608_1000170041.png",
+    "pyq-images/5/1781242416531_1000260550.jpg",
+    "pyq-images/5/1781242438176_1000170085.jpg",
+    "pyq-images/6/1781242679720_1000170041.png",
+    "pyq-images/6/1781242715527_1000170079.jpg",
+    "pyq-images/6/1781242735371_1000260550.jpg",
+    "pyq-images/6/1781242755497_1000170083.jpg",
+    "pyq-images/6/1781242782622_1000170085.jpg",
+    "pyq-images/6/1781242834278_1000332407.png",
+    "pyq-images/7/1781243726554_1000170085.jpg",
+    "pyq-images/7/1781243749304_1000170119.jpg",
+    "pyq-images/7/1781243774417_1000170041.png",
+    "pyq-images/7/1781243786125_1000332890.jpg",
+    "pyq-images/7/1781243862588_1000170083.jpg",
+    "pyq-images/7/1781243887522_1000332894.png",
+    "pyq-images/7/1781244020053_1000332903.png",
+    "pyq-images/7/1781244050502_1000170110.png",
+    "pyq-images/7/1781244142894_1000332444.jpg",
+    "pyq-images/7/1781244167569_1000260550.jpg",
+    "pyq-images/7/1781244207029_1000332495.jpg",
+    "pyq-images/7/1781244389604_1000332905.jpg",
+    "pyq-images/8/1781244449176_1000260550.jpg",
+    "pyq-images/8/1781244464747_1000307868.jpg",
+    "pyq-images/8/1781244481450_1000332886.jpg",
+    "pyq-images/8/1781244498164_1000332495.jpg",
+    "pyq-images/8/1781244514109_1000332891.jpg",
+    "pyq-images/8/1781244533303_1000170041.png",
+    "pyq-images/8/1781244578909_1000170077.jpg",
+    "pyq-images/8/1781244602675_1000332494.jpg",
+    "pyq-images/8/1781244644118_1000170085.jpg",
+    "pyq-images/8/1781244730427_1000332921.jpg",
+    "pyq-images/8/1781244741284_1000332920.jpg",
+    "pyq-images/9/1781244879728_1000332922.jpg",
+    "pyq-images/9/1781244888481_1000332925.jpg",
+    "students-artworks/1780846552471_1000317821.jpg",
+    "students-artworks/1780846621495_1000246887.jpg",
+    "students-artworks/1780847105721_1000261470.jpg",
+    "students-artworks/1780847863037_1000330632.jpg",
+    "students-artworks/1780847910910_1000330620.jpg",
+    "students-artworks/1780850047002_1000248806.jpg",
+    "students-artworks/1780850146100_1000245602.jpg",
+    "students-artworks/1780850298377_1000248074.jpg",
+    "students-artworks/1780851970737_1000330669.jpg",
+    "students-artworks/1781489684328_1000333837.jpg",
+    "students-artworks/1786167932803_1000353942.jpg",
+    "students-artworks/1786356701159_1000353686.jpg",
+    "students-artworks/1786680570478_1000355007.jpg"
+  ],
+  "counts": [
+    {
+      "table": "courses",
+      "scanned": 6,
+      "rowsToMigrate": 6
+    },
+    {
+      "table": "student_art_work",
+      "scanned": 13,
+      "rowsToMigrate": 13
+    },
+    {
+      "table": "mock_questions",
+      "scanned": 599,
+      "rowsToMigrate": 53
+    },
+    {
+      "table": "pyq_questions",
+      "scanned": 839,
+      "rowsToMigrate": 126
+    },
+    {
+      "table": "live_tests",
+      "scanned": 11,
+      "rowsToMigrate": 1
+    },
+    {
+      "table": "video_lectures",
+      "scanned": 101,
+      "rowsToMigrate": 0
+    }
+  ],
+  "missing": []
+}
